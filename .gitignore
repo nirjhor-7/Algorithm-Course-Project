@@ -1,0 +1,16 @@
+# Compiled binaries
+emergency_queue
+*.exe
+*.out
+
+# Build artifacts
+build/
+archive/
+*.o
+*.obj
+
+# Editor/OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
